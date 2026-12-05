@@ -15,7 +15,7 @@ LIMIT = 140
 
 
 def build_text():
-    text = ENTRY.strip()
+    text = " ".join(ENTRY.split())
     if len(text) > LIMIT:
         text = text[:LIMIT].rstrip()
     return text
